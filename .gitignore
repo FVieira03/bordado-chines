@@ -2,3 +2,6 @@
 index_backup.htm
 webcopy-origin.txt
 *.log
+
+*.bak
+links_checkout.txt
